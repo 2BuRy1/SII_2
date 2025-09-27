@@ -1,0 +1,412 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8/"
+     xml:base="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-8="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#hasAgeCategory -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#hasAgeCategory">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Player"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#AgeCategory"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#hasGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#hasGenre">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#likesGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#likesGenre">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Player"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#suitableFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#suitableFor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#AgeCategory"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#AgeCategory -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#AgeCategory"/>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Player -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Player"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#ADVENTURE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#ADVENTURE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Civilization -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Civilization">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#STRATEGY"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Counter_Strike -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Counter_Strike">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SHOOTER"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Fifa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Fifa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SPORTS"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Fortnite -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Fortnite">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SHOOTER"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#HollowKnight -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#HollowKnight">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#ADVENTURE"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#INDIE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#INDIE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#INDIE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#MarioKart -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#MarioKart">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RACING"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Minecraft -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Minecraft">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#INDIE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#NBA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#NBA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SPORTS"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#NeedForSpeed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#NeedForSpeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RACING"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Overwatch -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Overwatch">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SHOOTER"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#PUZZLE -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#PUZZLE">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Peggle -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Peggle">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#PUZZLE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Pokemon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Pokemon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RPG"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Portal -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Portal">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#PUZZLE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RACING -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RACING">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RPG -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RPG">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RocketLeague -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RocketLeague">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SPORTS"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SHOOTER -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SHOOTER">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SPORTS -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SPORTS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#STRATEGY -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#STRATEGY">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Skyrim -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Skyrim">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RPG"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Starcraft -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Starcraft">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#STRATEGY"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Tetris -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Tetris">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#PUZZLE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#The_Witcher_3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#The_Witcher_3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RPG"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Uncharted -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Uncharted">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#ADVENTURE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Zelda -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Zelda">
+        <rdf:type rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game"/>
+        <untitled-ontology-8:hasGenre rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#ADVENTURE"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult"/>
+        <untitled-ontology-8:suitableFor rdf:resource="http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

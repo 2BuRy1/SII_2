@@ -1,0 +1,276 @@
+@prefix : <http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8/> .
+
+<http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#hasAgeCategory
+:hasAgeCategory rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :Player ;
+                rdfs:range :AgeCategory .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#hasGenre
+:hasGenre rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          rdfs:domain :Game ;
+          rdfs:range :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#likesGenre
+:likesGenre rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            rdfs:domain :Player ;
+            rdfs:range :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#suitableFor
+:suitableFor rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain :Game ;
+             rdfs:range :AgeCategory .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#AgeCategory
+:AgeCategory rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Game
+:Game rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Genre
+:Genre rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Player
+:Player rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#ADVENTURE
+:ADVENTURE rdf:type owl:NamedIndividual ,
+                    :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Adult
+:Adult rdf:type owl:NamedIndividual .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Child
+:Child rdf:type owl:NamedIndividual .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Civilization
+:Civilization rdf:type owl:NamedIndividual ,
+                       :Game ;
+              :hasGenre :STRATEGY ;
+              :suitableFor :Adult ,
+                           :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Counter_Strike
+:Counter_Strike rdf:type owl:NamedIndividual ,
+                         :Game ;
+                :hasGenre :SHOOTER ;
+                :suitableFor :Adult .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Fifa
+:Fifa rdf:type owl:NamedIndividual ,
+               :Game ;
+      :hasGenre :SPORTS ;
+      :suitableFor :Adult ,
+                   :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Fortnite
+:Fortnite rdf:type owl:NamedIndividual ,
+                   :Game ;
+          :hasGenre :SHOOTER ;
+          :suitableFor :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#HollowKnight
+:HollowKnight rdf:type owl:NamedIndividual ,
+                       :Game ;
+              :hasGenre :ADVENTURE ,
+                        :INDIE ;
+              :suitableFor :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#INDIE
+:INDIE rdf:type owl:NamedIndividual ,
+                :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#MarioKart
+:MarioKart rdf:type owl:NamedIndividual ,
+                    :Game ;
+           :hasGenre :RACING ;
+           :suitableFor :Adult ,
+                        :Child ,
+                        :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Minecraft
+:Minecraft rdf:type owl:NamedIndividual ,
+                    :Game ;
+           :hasGenre :INDIE ;
+           :suitableFor :Adult ,
+                        :Child .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#NBA
+:NBA rdf:type owl:NamedIndividual ,
+              :Game ;
+     :hasGenre :SPORTS ;
+     :suitableFor :Adult ,
+                  :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#NeedForSpeed
+:NeedForSpeed rdf:type owl:NamedIndividual ,
+                       :Game ;
+              :hasGenre :RACING ;
+              :suitableFor :Adult ,
+                           :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Overwatch
+:Overwatch rdf:type owl:NamedIndividual ,
+                    :Game ;
+           :hasGenre :SHOOTER ;
+           :suitableFor :Adult ,
+                        :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#PUZZLE
+:PUZZLE rdf:type owl:NamedIndividual ,
+                 :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Peggle
+:Peggle rdf:type owl:NamedIndividual ,
+                 :Game ;
+        :hasGenre :PUZZLE ;
+        :suitableFor :Child ,
+                     :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Pokemon
+:Pokemon rdf:type owl:NamedIndividual ,
+                  :Game ;
+         :hasGenre :RPG ;
+         :suitableFor :Child ,
+                      :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Portal
+:Portal rdf:type owl:NamedIndividual ,
+                 :Game ;
+        :hasGenre :PUZZLE ;
+        :suitableFor :Child ,
+                     :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RACING
+:RACING rdf:type owl:NamedIndividual ,
+                 :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RPG
+:RPG rdf:type owl:NamedIndividual ,
+              :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#RocketLeague
+:RocketLeague rdf:type owl:NamedIndividual ,
+                       :Game ;
+              :hasGenre :SPORTS ;
+              :suitableFor :Child ,
+                           :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SHOOTER
+:SHOOTER rdf:type owl:NamedIndividual ,
+                  :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#SPORTS
+:SPORTS rdf:type owl:NamedIndividual ,
+                 :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#STRATEGY
+:STRATEGY rdf:type owl:NamedIndividual ,
+                   :Genre .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Skyrim
+:Skyrim rdf:type owl:NamedIndividual ,
+                 :Game ;
+        :hasGenre :RPG ;
+        :suitableFor :Adult ,
+                     :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Starcraft
+:Starcraft rdf:type owl:NamedIndividual ,
+                    :Game ;
+           :hasGenre :STRATEGY ;
+           :suitableFor :Adult .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Teen
+:Teen rdf:type owl:NamedIndividual .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Tetris
+:Tetris rdf:type owl:NamedIndividual ,
+                 :Game ;
+        :hasGenre :PUZZLE ;
+        :suitableFor :Adult ,
+                     :Child ,
+                     :Teen .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#The_Witcher_3
+:The_Witcher_3 rdf:type owl:NamedIndividual ,
+                        :Game ;
+               :hasGenre :RPG ;
+               :suitableFor :Adult .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Uncharted
+:Uncharted rdf:type owl:NamedIndividual ,
+                    :Game ;
+           :hasGenre :ADVENTURE ;
+           :suitableFor :Adult .
+
+
+###  http://www.semanticweb.org/montana/ontologies/2025/8/untitled-ontology-8#Zelda
+:Zelda rdf:type owl:NamedIndividual ,
+                :Game ;
+       :hasGenre :ADVENTURE ;
+       :suitableFor :Adult ,
+                    :Teen .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
